@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<title>Nidaamka Maareynta Dhiig-bixinta</title>
+<link rel="stylesheet" href="bloodDonation.css">
+</head>
+<body>
+<div class="tittle">
+    <img src="blood_08.jpg" alt="">
+    <h1>Nidaamka Maareynta Dhiig-bixinta</h1>
+</div>
+<div class="container">
+<h2>Diiwaangelinta Dhiig-bixiyayaasha</h2>
+<input type="text" id="name" placeholder="Magaca oo seddexan">
+<input type="number" id="age" placeholder="Da’da">
+<select id="blood">
+    <option value="">Nooca Dhiigga</option>
+    <option>A+</option><option>A-</option>
+    <option>B+</option><option>B-</option>
+    <option>O+</option><option>O-</option>
+    <option>AB+</option><option>AB-</option>
+</select>
+
+<input type="text" id="phone" placeholder="Telefoon nambarka">
+
+<button class="add-btn" onclick="addDonor()">Ku Dar Dhiig-bixiye</button>
+
+<p id="msg"></p>
+
+<br>
+
+<select id="searchBlood">
+    <option value="All"> Noocyada Dhiigga</option>
+    <option>A+</option><option>A-</option>
+    <option>B+</option><option>B-</option>
+    <option>O+</option><option>O-</option>
+    <option>AB+</option><option>AB-</option>
+</select>
+
+<button onclick="searchBlood()">Raadi</button>
+
+<p id="result"></p>
+
+<div id="stats">
+    <p>Wadarta Dhiig-bixiyayaasha: <span id="total">0</span></p>
+    <p>Tirada Noocyada Dhiigga:</p>
+    <ul id="groupCount"></ul>
+</div>
+</div>
+
+<div class="container2">
+<h3>Liiska Dhiig-bixiyayaasha</h3>
+
+<table>
+<thead>
+<tr>
+    <th>Magac</th>
+    <th>Da’da</th>
+    <th>Nooca Dhiigga</th>
+    <th>Telefoon-nambarka</th>
+    <th>status</th>
+</tr>
+</thead>
+<tbody id="table"></tbody>
+</table>
+</div>
+<script src="bloodDonation.js" ></script>
+</body>
+</html>
